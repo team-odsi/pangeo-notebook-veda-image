@@ -50,7 +50,7 @@ jobs:
       with:
         registry-type: public
 
-    - uses: int128/create-ecr-repository-action@c1b18173fe6f1285019539f07583f568bc304154 # v1.99.0
+    - uses: int128/create-ecr-repository-action@15dd58ca798c026af906d0c0ff4844e062412846 # v1.520.0
       with:
         repository: ${{ env.IMAGE_NAME}}
         public: true
